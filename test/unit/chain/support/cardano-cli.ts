@@ -330,6 +330,6 @@ export class CardanoCliOracle {
       JSON.stringify({ type: 'Tx ConwayEra', description: '', cborHex: txCborHex }),
       'utf8',
     );
-    return this.run(['conway', 'transaction', 'txid', '--tx-file', path]);
+    return this.run(['conway', 'transaction', 'txid', '--tx-file', path, '--output-text']);
   }
 }

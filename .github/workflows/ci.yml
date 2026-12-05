@@ -120,3 +120,9 @@ jobs:
 
       - name: Cross-check the corpus against cardano-cli
         run: npm run test:cli
+
+      # The unit project holds cardano-cli cross-checks that skip when no binary
+      # is on PATH. The verify job installs none, so this is the only place they
+      # run, and they run against the pinned version.
+      - name: Run the cardano-cli gated unit tests
+        run: npx vitest run --project unit
