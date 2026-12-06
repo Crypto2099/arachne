@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "latestTestedAt": "2026-12-05T15:44:35.712Z",
+  "latestTestedAt": "2026-12-06T15:45:49.632Z",
   "engines": [
     {
       "id": "cardano-binary",
@@ -535,6 +535,42 @@
       ],
       "results": [
         {
+          "version": "2.0.1",
+          "channel": "current",
+          "path": "decode",
+          "testedAt": "2026-12-06T15:45:07.998Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 284,
+            "agreed": 284,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/meshsdk-core/2.0.1-decode.json"
+        },
+        {
+          "version": "2.0.1",
+          "channel": "current",
+          "path": "construct",
+          "testedAt": "2026-12-06T15:44:53.141Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "definite",
+          "summary": {
+            "total": 142,
+            "agreed": 142,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/meshsdk-core/2.0.1.json"
+        },
+        {
           "version": "2.0.0",
           "channel": "current",
           "path": "decode",
@@ -709,6 +745,60 @@
         "pycardano"
       ],
       "results": [
+        {
+          "version": "0.224.6",
+          "channel": "current",
+          "path": "decode-onchain",
+          "testedAt": "2026-12-06T15:45:49.632Z",
+          "corpusDigest": "b7c8500b241d5a390de1a0db9f9560b0460913352f35392ec34a9bac",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 16,
+            "agreed": 16,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.224.6-decode-onchain.json"
+        },
+        {
+          "version": "0.224.6",
+          "channel": "current",
+          "path": "decode",
+          "testedAt": "2026-12-06T15:45:32.753Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 284,
+            "agreed": 284,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.224.6-decode.json"
+        },
+        {
+          "version": "0.224.6",
+          "channel": "current",
+          "path": "construct",
+          "testedAt": "2026-12-06T15:45:13.515Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "cardanoBinary",
+          "summary": {
+            "total": 142,
+            "agreed": 142,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.224.6.json"
+        },
         {
           "version": "0.224.5",
           "channel": "current",
