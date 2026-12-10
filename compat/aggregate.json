@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "latestTestedAt": "2026-12-05T15:44:35.712Z",
+  "latestTestedAt": "2026-12-10T22:55:59.903Z",
   "engines": [
     {
       "id": "cardano-binary",
@@ -535,6 +535,42 @@
       ],
       "results": [
         {
+          "version": "2.0.1",
+          "channel": "current",
+          "path": "decode",
+          "testedAt": "2026-12-06T15:45:07.998Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 284,
+            "agreed": 284,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/meshsdk-core/2.0.1-decode.json"
+        },
+        {
+          "version": "2.0.1",
+          "channel": "current",
+          "path": "construct",
+          "testedAt": "2026-12-06T15:44:53.141Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "definite",
+          "summary": {
+            "total": 142,
+            "agreed": 142,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/meshsdk-core/2.0.1.json"
+        },
+        {
           "version": "2.0.0",
           "channel": "current",
           "path": "decode",
@@ -709,6 +745,330 @@
         "pycardano"
       ],
       "results": [
+        {
+          "version": "0.225.4",
+          "channel": "current",
+          "path": "decode-onchain",
+          "testedAt": "2026-12-10T22:55:59.903Z",
+          "corpusDigest": "b7c8500b241d5a390de1a0db9f9560b0460913352f35392ec34a9bac",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 16,
+            "agreed": 16,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.225.4-decode-onchain.json"
+        },
+        {
+          "version": "0.225.4",
+          "channel": "current",
+          "path": "decode",
+          "testedAt": "2026-12-10T22:55:41.663Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 284,
+            "agreed": 284,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.225.4-decode.json"
+        },
+        {
+          "version": "0.225.4",
+          "channel": "current",
+          "path": "construct",
+          "testedAt": "2026-12-10T22:55:23.159Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "cardanoBinary",
+          "summary": {
+            "total": 142,
+            "agreed": 142,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.225.4.json"
+        },
+        {
+          "version": "0.225.3",
+          "channel": "current",
+          "path": "decode-onchain",
+          "testedAt": "2026-12-09T21:12:31.753Z",
+          "corpusDigest": "b7c8500b241d5a390de1a0db9f9560b0460913352f35392ec34a9bac",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 16,
+            "agreed": 16,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.225.3-decode-onchain.json"
+        },
+        {
+          "version": "0.225.3",
+          "channel": "current",
+          "path": "decode",
+          "testedAt": "2026-12-09T21:12:13.565Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 284,
+            "agreed": 284,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.225.3-decode.json"
+        },
+        {
+          "version": "0.225.3",
+          "channel": "current",
+          "path": "construct",
+          "testedAt": "2026-12-09T21:11:55.176Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "cardanoBinary",
+          "summary": {
+            "total": 142,
+            "agreed": 142,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.225.3.json"
+        },
+        {
+          "version": "0.225.2",
+          "channel": "current",
+          "path": "decode-onchain",
+          "testedAt": "2026-12-08T18:38:41.609Z",
+          "corpusDigest": "b7c8500b241d5a390de1a0db9f9560b0460913352f35392ec34a9bac",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 16,
+            "agreed": 16,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.225.2-decode-onchain.json"
+        },
+        {
+          "version": "0.225.2",
+          "channel": "current",
+          "path": "decode",
+          "testedAt": "2026-12-08T18:38:25.117Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 284,
+            "agreed": 284,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.225.2-decode.json"
+        },
+        {
+          "version": "0.225.2",
+          "channel": "current",
+          "path": "construct",
+          "testedAt": "2026-12-08T18:38:07.923Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "cardanoBinary",
+          "summary": {
+            "total": 142,
+            "agreed": 142,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.225.2.json"
+        },
+        {
+          "version": "0.225.0",
+          "channel": "current",
+          "path": "decode-onchain",
+          "testedAt": "2026-12-07T19:46:29.489Z",
+          "corpusDigest": "b7c8500b241d5a390de1a0db9f9560b0460913352f35392ec34a9bac",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 16,
+            "agreed": 16,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.225.0-decode-onchain.json"
+        },
+        {
+          "version": "0.225.0",
+          "channel": "current",
+          "path": "decode",
+          "testedAt": "2026-12-07T19:46:07.721Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 284,
+            "agreed": 284,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.225.0-decode.json"
+        },
+        {
+          "version": "0.225.0",
+          "channel": "current",
+          "path": "construct",
+          "testedAt": "2026-12-07T19:45:43.893Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "cardanoBinary",
+          "summary": {
+            "total": 142,
+            "agreed": 142,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.225.0.json"
+        },
+        {
+          "version": "0.224.7",
+          "channel": "previous",
+          "path": "decode-onchain",
+          "testedAt": "2026-12-07T19:47:34.622Z",
+          "corpusDigest": "b7c8500b241d5a390de1a0db9f9560b0460913352f35392ec34a9bac",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 16,
+            "agreed": 16,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.224.7-decode-onchain.json"
+        },
+        {
+          "version": "0.224.7",
+          "channel": "previous",
+          "path": "decode",
+          "testedAt": "2026-12-07T19:47:13.605Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 284,
+            "agreed": 284,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.224.7-decode.json"
+        },
+        {
+          "version": "0.224.7",
+          "channel": "previous",
+          "path": "construct",
+          "testedAt": "2026-12-07T19:46:51.511Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "cardanoBinary",
+          "summary": {
+            "total": 142,
+            "agreed": 142,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.224.7.json"
+        },
+        {
+          "version": "0.224.6",
+          "channel": "current",
+          "path": "decode-onchain",
+          "testedAt": "2026-12-06T15:45:49.632Z",
+          "corpusDigest": "b7c8500b241d5a390de1a0db9f9560b0460913352f35392ec34a9bac",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 16,
+            "agreed": 16,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.224.6-decode-onchain.json"
+        },
+        {
+          "version": "0.224.6",
+          "channel": "current",
+          "path": "decode",
+          "testedAt": "2026-12-06T15:45:32.753Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 284,
+            "agreed": 284,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.224.6-decode.json"
+        },
+        {
+          "version": "0.224.6",
+          "channel": "current",
+          "path": "construct",
+          "testedAt": "2026-12-06T15:45:13.515Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "cardanoBinary",
+          "summary": {
+            "total": 142,
+            "agreed": 142,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/gouroboros/0.224.6.json"
+        },
         {
           "version": "0.224.5",
           "channel": "current",
@@ -3194,6 +3554,60 @@
         "pycardano"
       ],
       "results": [
+        {
+          "version": "1.5.2",
+          "channel": "current",
+          "path": "decode-onchain",
+          "testedAt": "2026-12-08T18:39:26.300Z",
+          "corpusDigest": "b7c8500b241d5a390de1a0db9f9560b0460913352f35392ec34a9bac",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 16,
+            "agreed": 16,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/pallas/1.5.2-decode-onchain.json"
+        },
+        {
+          "version": "1.5.2",
+          "channel": "current",
+          "path": "decode",
+          "testedAt": "2026-12-08T18:39:12.221Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 284,
+            "agreed": 284,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/pallas/1.5.2-decode.json"
+        },
+        {
+          "version": "1.5.2",
+          "channel": "current",
+          "path": "construct",
+          "testedAt": "2026-12-08T18:38:57.599Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "definite",
+          "summary": {
+            "total": 142,
+            "agreed": 142,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/pallas/1.5.2.json"
+        },
         {
           "version": "1.5.1",
           "channel": "current",
