@@ -89,7 +89,7 @@ jobs:
   cardano-cli:
     runs-on: ubuntu-latest
     env:
-      CARDANO_CLI_VERSION: 11.2.3.1
+      CARDANO_CLI_VERSION: 11.8.0.0
     steps:
       - uses: actions/checkout@v5
 
