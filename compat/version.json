@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "latestTestedAt": "2026-12-19T12:20:53.323Z",
-  "aggregateDigest": "b9f50b1d3d8f8b3b5ce9819e3112046758f313327d2a8828693de9cc4b4151fe",
+  "latestTestedAt": "2026-12-21T15:35:29.545Z",
+  "aggregateDigest": "6105f56654a94a38ea0902ac12ce42b2cde33b415d6d4cd6eaf2eed728414428",
   "toolCount": 12,
-  "resultCount": 231
+  "resultCount": 233
 }

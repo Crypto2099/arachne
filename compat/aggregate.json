@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "latestTestedAt": "2026-12-19T12:20:53.323Z",
+  "latestTestedAt": "2026-12-21T15:35:29.545Z",
   "engines": [
     {
       "id": "cardano-binary",
@@ -84,6 +84,42 @@
         "pycardano"
       ],
       "results": [
+        {
+          "version": "11.9.0.0",
+          "channel": "current",
+          "path": "decode",
+          "testedAt": "2026-12-21T15:35:29.545Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "framing-preserving",
+          "summary": {
+            "total": 284,
+            "agreed": 284,
+            "diverged": 0,
+            "refused": 0,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/cardano-cli/11.9.0.0-decode.json"
+        },
+        {
+          "version": "11.9.0.0",
+          "channel": "current",
+          "path": "construct",
+          "testedAt": "2026-12-21T15:35:26.129Z",
+          "corpusDigest": "82c304f8fbb84fb18394632434d291dd0d1668f61c8751d162c7660d",
+          "arachneVersion": "arachne@0.1.0",
+          "status": "tested",
+          "framing": "cardanoBinary",
+          "summary": {
+            "total": 142,
+            "agreed": 135,
+            "diverged": 0,
+            "refused": 7,
+            "unsupported": 0
+          },
+          "resultFile": "compat/results/cardano-cli/11.9.0.0.json"
+        },
         {
           "version": "11.8.0.0",
           "channel": "current",
